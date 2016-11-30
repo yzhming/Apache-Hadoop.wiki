@@ -164,3 +164,9 @@ $ cat output/*
 - 分布式模式
 
   有关分布式集群的安装，参考 [Cluster Setup][5]
+
+  [1]: https://wiki.apache.org/hadoop/Hadoop2OnWindows
+  [2]: https://wiki.apache.org/hadoop/HadoopJavaVersions
+  [3]: http://www.apache.org/dyn/closer.cgi/hadoop/common/
+  [4]: http://hadoop.apache.org/docs/r2.7.3/hadoop-project-dist/hadoop-common/SingleCluster.html#YARN_on_Single_Node
+  [5]: http://hadoop.apache.org/docs/r2.7.3/hadoop-project-dist/hadoop-common/ClusterSetup.html
