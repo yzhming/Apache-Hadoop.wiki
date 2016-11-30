@@ -1,1 +1,2 @@
-Welcome to the Apache-Hadoop wiki!
+* [Apache Hadoop 官方文档](https://github.com/yzhming/Apache-Hadoop/wiki/Apache-Hadoop-%E5%AE%98%E6%96%B9%E6%96%87%E6%A1%A3)
+* [Hadoop:集群安装](https://github.com/yzhming/Apache-Hadoop/wiki/Hadoop:%E9%9B%86%E7%BE%A4%E5%AE%89%E8%A3%85)
